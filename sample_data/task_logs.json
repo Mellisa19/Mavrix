@@ -1,0 +1,122 @@
+[
+    {
+        "task_id": "task_001",
+        "task_type": "email_campaign",
+        "domain": "marketing",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 250,
+        "complexity": 3,
+        "retries": 0,
+        "timestamp": "2026-04-27T08:15:00Z"
+    },
+    {
+        "task_id": "task_002",
+        "task_type": "lead_followup",
+        "domain": "sales",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 180,
+        "complexity": 2,
+        "retries": 1,
+        "timestamp": "2026-04-27T08:30:00Z"
+    },
+    {
+        "task_id": "task_003",
+        "task_type": "invoice_generation",
+        "domain": "finance",
+        "success": false,
+        "user_intervention": true,
+        "error_occurred": true,
+        "latency_ms": 450,
+        "complexity": 4,
+        "retries": 2,
+        "timestamp": "2026-04-27T09:00:00Z"
+    },
+    {
+        "task_id": "task_004",
+        "task_type": "support_ticket",
+        "domain": "customer_support",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 320,
+        "complexity": 3,
+        "retries": 0,
+        "timestamp": "2026-04-27T09:15:00Z"
+    },
+    {
+        "task_id": "task_005",
+        "task_type": "email_campaign",
+        "domain": "marketing",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 150,
+        "complexity": 1,
+        "retries": 0,
+        "timestamp": "2026-04-27T09:30:00Z"
+    },
+    {
+        "task_id": "task_006",
+        "task_type": "lead_followup",
+        "domain": "sales",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 220,
+        "complexity": 2,
+        "retries": 1,
+        "timestamp": "2026-04-27T10:00:00Z"
+    },
+    {
+        "task_id": "task_007",
+        "task_type": "invoice_generation",
+        "domain": "finance",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 380,
+        "complexity": 3,
+        "retries": 1,
+        "timestamp": "2026-04-27T10:15:00Z"
+    },
+    {
+        "task_id": "task_008",
+        "task_type": "support_ticket",
+        "domain": "customer_support",
+        "success": false,
+        "user_intervention": true,
+        "error_occurred": true,
+        "latency_ms": 890,
+        "complexity": 2,
+        "retries": 4,
+        "timestamp": "2026-04-27T10:30:00Z"
+    },
+    {
+        "task_id": "task_009",
+        "task_type": "email_campaign",
+        "domain": "marketing",
+        "success": true,
+        "user_intervention": false,
+        "error_occurred": false,
+        "latency_ms": 280,
+        "complexity": 2,
+        "retries": 0,
+        "timestamp": "2026-04-27T10:45:00Z"
+    },
+    {
+        "task_id": "task_010",
+        "task_type": "lead_followup",
+        "domain": "sales",
+        "success": false,
+        "user_intervention": true,
+        "error_occurred": false,
+        "latency_ms": 520,
+        "complexity": 3,
+        "retries": 3,
+        "timestamp": "2026-04-27T11:00:00Z"
+    }
+]

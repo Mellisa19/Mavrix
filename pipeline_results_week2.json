@@ -1,0 +1,155 @@
+[
+  {
+    "task_id": "task_001",
+    "task_type": "email_campaign",
+    "domain": "marketing",
+    "confidence_score": 72.28,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": false,
+    "anomaly_severity": "none",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.982,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_002",
+    "task_type": "lead_followup",
+    "domain": "sales",
+    "confidence_score": 65.8,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": false,
+    "anomaly_severity": "none",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.955,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_003",
+    "task_type": "invoice_generation",
+    "domain": "finance",
+    "confidence_score": 12.04,
+    "confidence_tier": "LOW",
+    "anomaly_detected": true,
+    "anomaly_severity": "medium",
+    "escalate_to_guardrail": true,
+    "anomaly_reasons": [
+      "cold_start: task type 'invoice_generation' has 2 historical sample(s) (minimum 3 required)",
+      "error_and_intervention: task both errored and required human intervention \u2014 indicates systemic failure"
+    ],
+    "final_action": "escalate_to_guardrail",
+    "predicted_success_probability": 0.226,
+    "prediction_confidence": "low"
+  },
+  {
+    "task_id": "task_004",
+    "task_type": "support_ticket",
+    "domain": "customer_support",
+    "confidence_score": 61.24,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": true,
+    "anomaly_severity": "low",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [
+      "cold_start: task type 'support_ticket' has 2 historical sample(s) (minimum 3 required)"
+    ],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.976,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_005",
+    "task_type": "email_campaign",
+    "domain": "marketing",
+    "confidence_score": 77.64,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": false,
+    "anomaly_severity": "none",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.996,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_006",
+    "task_type": "lead_followup",
+    "domain": "sales",
+    "confidence_score": 65.44,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": false,
+    "anomaly_severity": "none",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.946,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_007",
+    "task_type": "invoice_generation",
+    "domain": "finance",
+    "confidence_score": 53.56,
+    "confidence_tier": "LOW",
+    "anomaly_detected": true,
+    "anomaly_severity": "low",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [
+      "cold_start: task type 'invoice_generation' has 2 historical sample(s) (minimum 3 required)"
+    ],
+    "final_action": "escalate_to_guardrail",
+    "predicted_success_probability": 0.829,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_008",
+    "task_type": "support_ticket",
+    "domain": "customer_support",
+    "confidence_score": 9.68,
+    "confidence_tier": "LOW",
+    "anomaly_detected": true,
+    "anomaly_severity": "high",
+    "escalate_to_guardrail": true,
+    "anomaly_reasons": [
+      "cold_start: task type 'support_ticket' has 2 historical sample(s) (minimum 3 required)",
+      "retry_hard_cap: 4 retries exceeds hard cap of 3",
+      "error_and_intervention: task both errored and required human intervention \u2014 indicates systemic failure"
+    ],
+    "final_action": "escalate_to_guardrail",
+    "predicted_success_probability": 0.002,
+    "prediction_confidence": "low"
+  },
+  {
+    "task_id": "task_009",
+    "task_type": "email_campaign",
+    "domain": "marketing",
+    "confidence_score": 74.92,
+    "confidence_tier": "MEDIUM",
+    "anomaly_detected": false,
+    "anomaly_severity": "none",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [],
+    "final_action": "proceed_with_monitoring",
+    "predicted_success_probability": 0.988,
+    "prediction_confidence": "high"
+  },
+  {
+    "task_id": "task_010",
+    "task_type": "lead_followup",
+    "domain": "sales",
+    "confidence_score": 20.6,
+    "confidence_tier": "LOW",
+    "anomaly_detected": true,
+    "anomaly_severity": "medium",
+    "escalate_to_guardrail": false,
+    "anomaly_reasons": [
+      "retry_hard_cap: 3 retries exceeds hard cap of 3"
+    ],
+    "final_action": "escalate_to_guardrail",
+    "predicted_success_probability": 0.05,
+    "prediction_confidence": "low"
+  }
+]
